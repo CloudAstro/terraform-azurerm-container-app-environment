@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.0](https://github.com/CloudAstro/terraform-azurerm-container-app-environment/compare/v1.0.0...v1.1.0) (2026-06-18)
+
+
+### Features
+
+* bump tf and provider version ([426f0b7](https://github.com/CloudAstro/terraform-azurerm-container-app-environment/commit/426f0b73b52c505c33c26de2fe0466bc74982618))
+
 ## 1.0.0 (2025-08-21)
 
 
